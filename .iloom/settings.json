@@ -1,0 +1,11 @@
+{
+  "capabilities": {
+    "web": {
+      "basePort": 8000
+    }
+  },
+  "colors": {
+    "terminal": true,
+    "vscode": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "capabilities": ["web"],
+  "scripts": {
+    "install": "pip install -e .",
+    "test": "pytest",
+    "dev": "uvicorn app:app --reload",
+    "lint": "ruff check .",
+    "typecheck": "mypy ."
+  }
+}
